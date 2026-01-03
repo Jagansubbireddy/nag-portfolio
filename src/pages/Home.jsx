@@ -170,9 +170,9 @@ const Home = () => {
                 <div className="relative z-10 w-full">
                     <div className="mx-auto max-w-4xl px-4 md:px-8">
                         <HeroInfoCard
-                            name="Jagan"
-                            headline="Software Engineer (AI/CV Engineer) | Data Analyst"
-                            tagline="Experienced Software Engineer with a focus on AI and Computer Vision engineering, skilled in data analysis. Outside of my core role, I apply my expertise to data analytics, using data to drive business decisions and improve processes."
+                            name="Nagaraju"
+                            headline="Power BI Developer | Data Analyst"
+                            tagline="Power BI Developer with 4+ years of experience in data visualization, DAX, SQL, and Power Query, delivering impactful dashboards and insights to drive data-driven business decisions."
                         />
                     </div>
                 </div>

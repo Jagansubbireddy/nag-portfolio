@@ -45,11 +45,11 @@ const Contact = () => {
                 <motion.li className="flex items-center gap-3" variants={item(0.1)}>
                     <FaEnvelope className="text-indigo-600 dark:text-indigo-400" />
                     <a
-                        href="subbireddyjagan@gmail.com"
+                        href="nagarajaaturi2@gmail.com"
                         className="hover:underline"
-                        aria-label="Email Jagan"
+                        aria-label="Email Nagaraju"
                     >
-                        subbireddyjagan@gmail.com
+                        nagarajaaturi2@gmail.com
                     </a>
                 </motion.li>
 

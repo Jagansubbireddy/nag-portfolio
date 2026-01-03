@@ -139,37 +139,67 @@ export default function Experience() {
 
     const roles = [
         {
-            title: "Software Engineer",
-            company: "Kloudspot · Bangalore, India",
-            period: "Dec 2023 — Present",
+            title: "Power BI Developer",
+            company: "Wissen InfoTech Pvt Ltd || Client: GE || Bangalore ",
+            period: "Oct 2022 — Jan 2025",
             current: true,
-            bullets: [
-                "Data Analysis & Insights: Analyzed large datasets from GMR Hyderabad's retail data to uncover trends, customer behaviors, and sales patterns. Developed scripts to automate data cleaning and preprocessing, improving the efficiency of subsequent analyses and reports for business decision-making.",
-                "Led Video Analytics for GMR Kamalanga Energy Ltd (GKEL): Managed end-to-end video analytics, including data collection, annotation, and cleaning, optimized YOLOv11 model performance for real-time analytics, handled bug fixes and production support, and facilitated daily client calls to resolve issues and ensure seamless project execution.",
-                "Developed Data-Driven Solutions: Architected a robust VariationManager system in Python to streamline complex camera-to-model mappings across multi-GPU environments. Automated configuration file generation for YOLO v4 and YOLO v8 inference pipelines, focusing on optimizing data flows and improving model performance.",
+            bullets: [,
+                "Designed operational performance and cost analytics for various aircraft engine components. Boosting user retention by 30%.",
+                "Developed real-time sales reports, tracking peak purchase times and weak products.",
+                "Created DAX-powered metrics measuring discount effectiveness, campaign success, and return-on-and-spend (ROAS).Enhanced decision-making, increasing ROI by 15%",
+                "Integrated Google Analytics & Snowflake, improving cross-platform sync.",
+                "Built inventory optimization dashboards to track restocking needs and supplier performance, minimizing stock outs by 25%.",
+                "Engineered comprehensive reporting tools that enabled immediate price adjustments based on market trends; findings directly contributed to fixing three major issues related to profit margin optimization in product lines.",
+                "Compiled comprehensive documentation on reporting methodologies, reducing onboarding time for new hires by 18%. Streamlined training for faster onboarding.",
+                "Reduced cart abandonment by 22% by identifying key drop-off points and implementing targeted promotions. Improved customer retention through promotional strategies.",
+                "Boosted website conversion rates by 18% using optimized funnel tracking and A/B testing."
                 
-                "Integrated Data Management Systems: Developed dynamic configuration file creation and loading for NVIDIA DeepStream, enhancing data processing capabilities and enabling more efficient workflows for real-time analytics.",
-                
-                "Data Optimization & Testing: Conducted extensive end-to-end testing for the smart record feature integration, analyzing data flows and optimizing performance for large-scale deployments.",
-                
-                "Model Analysis & Optimization: Generated YOLOv4 and YOLOv8 engine files, performed INT8 conversion, and analyzed model accuracy using performance metrics, ensuring that data models were tuned for high accuracy in real-world applications.",
-                
-                "Data Pipeline Development: Integrated SGIE to PGIE mapping in NVIDIA DeepStream, enabling efficient metadata flow and supporting better multi-model processing. This required in-depth analysis and testing of data pipelines to ensure accuracy and consistency across multiple models.",
-                
-                "Data Collection & Synthetic Data Generation: Generated over 2 million synthetic license plates for Oman and Kuwait as part of the GCC-ANPR project. Integrated and tested ANPR models to optimize license plate recognition accuracy through data analysis and model evaluation."
+           
+           
             ],
 
             tech: [
-                "Python",
-                "SQL",
                 "Power BI",
-                "Deepstream",
-                "Docker",
-                "NumPy",
-                "Pandas",
+                "SQL",
+                "Data Cleaning",
             ],
             links: [],
-        }
+        },
+
+        {
+            title: "Power BI Developer",
+            company: "Tata Consultancy Services || Bangalore ",
+            period: "Nov 2020 — Sep 2022",
+            current: true,
+            bullets: [,
+                "Developed sales analytics dashboards tracking revenue, deal closures, and client retention, leading to a 20% increase in strategic decision-making accuracy.",
+                "Created DAX measures to analyses average deal size, upselling trends, & sales cycle duration.",
+                "Implemented row-level security (RLS) to ensure data privacy across sales teams",
+                "Refined KPIs with sales executives, boosting transparency by 22%. Conducted SQL-driven insights extraction",
+                "Optimized Power BI datasets and reports, improving query performance by 30%",
+                "Built interactive reports on region performance, customer segmentation & revenue trends",
+                "Assisted In Developing Dashboard Prototypes For Internal Reporting.",
+                "Extracted And Transformed Data Using Power Query And SQL Queries.",
+                "Created Basic DAX Calculations To Support Business Metrics.",
+                "Supported The Optimization Of Report Refresh Schedules And Data Model Efficiency.",
+
+
+
+
+
+
+           
+           
+            ],
+
+            tech: [
+                "Power BI",
+                "SQL",
+                "Data Cleaning",
+            ],
+            links: [],
+        },
+
     ];
 
     const [showAll] = useState(true); // keep full timeline visible; toggleable if you want

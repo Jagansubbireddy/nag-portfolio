@@ -11,24 +11,17 @@ const About = () => {
                     <h3 className="text-3xl font-bold mb-4">About Me</h3>
 
                     <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-200">
-                        I’m an Software Engineer with hands-on experience building real-time systems that operate reliably in dynamic environments. 
+                        I’m a Power BI Developer with 4+ years of experience designing and deploying data-driven business intelligence solutions in dynamic environments. My expertise lies in transforming complex datasets into actionable insights, enabling data-driven decision-making and business process optimization.
+
+                        While my primary focus is on Power BI development, I have honed strong skills in data cleaning, data visualization, and ETL processes using Power BI, DAX, SQL, and Power Query. I’m passionate about creating dashboards and reports that not only provide transparency but also enhance strategic decision-making across teams.
+
+                        I have worked with diverse teams to integrate data from multiple sources, including Google Analytics and Snowflake, and developed real-time reports that have led to measurable improvements in ROI, customer retention, and operational efficiency. My approach is rooted in problem-solving and delivering high-impact, user-friendly reporting solutions that support business growth.
+
+                        Open to new challenges in Data Analytics, Business Intelligence, and Power BI development, I’m eager to continue applying my technical expertise to help businesses leverage data for better decision-making and process improvement.
                         
                     </p>
 
-                    <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-200 mt-5">
-                        While my background is in AI and computer vision, I’m now expanding my expertise into <span className="font-medium">Data Analytics</span>. 
-                        I’ve developed strong skills in <span className="font-medium">data cleaning, exploratory data analysis (EDA),</span> and <span className="font-medium">data visualization </span> 
-                        using tools like Python, Pandas, and Matplotlib. I’m passionate about transforming complex datasets into actionable insights that drive business decisions.
-                    </p>
-
-                    <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-200 mt-5">
-                        I’m focused on applying data-driven decision-making to optimize business processes and improve user experience. 
-                        My approach is rooted in a mix of technical proficiency, problem-solving, and a keen understanding of the value of clean, actionable data.
-                    </p>
-
-                    <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-200 mt-5">
-                        <span className="font-semibold">Open to</span> roles and meaningful collaborations in Data Analytics, Data Science, and business intelligence.
-                    </p>
+                    
 
                     {/* Open Source & Community Section (DeepStream only) */}
                     <section id="community" className="py-16">

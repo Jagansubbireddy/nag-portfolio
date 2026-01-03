@@ -19,7 +19,7 @@ const Navbar = () => {
     return (
         <header className="fixed top-0 left-0 w-full bg-white/80 dark:bg-slate-900/80 shadow z-50 backdrop-blur">
             <nav className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-                <h1 className="text-2xl font-bold tracking-tight">Jagannath S</h1>
+                <h1 className="text-2xl font-bold tracking-tight">Nagarajareddy Aturi</h1>
                 <div className="hidden md:flex space-x-6 text-sm font-medium">
                     <Link to="/" className="hover:text-indigo-600 transition">Home</Link>
                     <Link to="/" state={{ scrollTo: "about" }} className="hover:text-indigo-600 transition">About</Link>
@@ -35,7 +35,7 @@ const Navbar = () => {
                     <a href="https://www.linkedin.com/in/s-jagannath-b8131123b/" target="_blank" rel="noreferrer">
                         <FaLinkedin size={18} />
                     </a>
-                    <a href="subbireddyjagan@gmail.com">
+                    <a href="nagarajaaturi2@gmail.com">
                         <FaEnvelope size={18} />
                     </a>
                     <a href="/resume.pdf" download className="ml-2" title="Download Resume">
